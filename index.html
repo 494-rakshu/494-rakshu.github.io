@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakshitha Reddy – Cloud &amp; Security Portfolio</title>
+<meta name="description" content="Rakshitha Reddy, final-year B.Tech CSE student focused on cloud security, AWS, AI and blockchain. Projects, certifications and recognitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF3F4;--ink:#10222B;--mute:#55686F;--line:#CBD8DB;--card:#FFFFFF;--teal:#0A6B6F;--teal-d:#07484B;--amber:#E39B2D;--night:#0C1A21;--r:6px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.65 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(238,243,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:700 1.15rem 'Bricolage Grotesque';color:var(--ink);text-decoration:none}
+.nav nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:var(--mute);text-decoration:none;font-size:.9rem;font-weight:500;white-space:nowrap}.nav nav a:hover{color:var(--teal)}
+section{padding:76px 0 8px}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:10px}
+.sub{color:var(--mute);max-width:60ch;margin:0 0 30px}
+/* hero */
+.hero{padding:56px 0 20px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:-.02em}
+.role{font:500 1.05rem 'Instrument Sans';color:var(--teal-d);margin:14px 0 14px}
+.hero p.intro{max-width:52ch;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 18px}
+.btn{display:inline-block;padding:11px 20px;border-radius:var(--r);font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:#fff}.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.social a{margin-right:16px;font-weight:500}
+.feed{background:var(--night);color:#BFD3D6;border-radius:10px;padding:0;font:400 .78rem/1.7 'JetBrains Mono',monospace;box-shadow:0 18px 40px -22px #0c1a21;overflow:hidden}
+.feed .bar{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid #1E3540;color:#7FA0A6}
+.feed ul{list-style:none;margin:0;padding:12px 16px;min-height:236px}
+.feed li{display:flex;gap:10px;white-space:nowrap;overflow:hidden}
+.feed .t{color:#5E7F86}.feed .ok{color:#7FD1AE}.feed .warn{color:var(--amber);font-weight:500}
+.feed li.new{animation:in .5s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+/* about */
+.cols{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);padding:5px 12px;border-radius:99px;font-size:.88rem}
+.about-int li{padding:9px 0;border-bottom:1px solid var(--line);list-style:none}.about-int{padding:0;margin:0}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills div{background:var(--card);border-left:4px solid var(--teal);padding:18px 20px;border-radius:0 var(--r) var(--r) 0}
+.skills h3{font-size:1.05rem;margin-bottom:10px}
+/* projects */
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;margin-bottom:18px;display:grid;grid-template-columns:200px 1fr;gap:26px}
+.proj .when{font:500 .8rem 'JetBrains Mono',monospace;color:var(--mute)}
+.proj h3{font-size:1.4rem;margin-bottom:8px}
+.proj ul{margin:10px 0 14px;padding-left:18px}.proj li{margin:2px 0}
+.stack{font:400 .82rem 'JetBrains Mono',monospace;color:var(--teal-d)}
+.proj.featured{border-color:var(--teal);box-shadow:6px 6px 0 var(--teal)}
+/* timeline */
+.tl{border-left:2px solid var(--teal);margin-left:6px;padding-left:24px}
+.tl article{position:relative;margin-bottom:26px}.tl article:before{content:"";position:absolute;left:-32px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.tl h3{font-size:1.2rem}.tl .meta{color:var(--mute);font-size:.9rem}.tl ul{margin:8px 0 0;padding-left:18px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.card b{display:block}.card span{color:var(--mute);font-size:.88rem}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.cert:hover{border-color:var(--teal)}
+.cert .im{height:190px;background:#dfe8ea;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cert img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.cert .tx{padding:12px 16px}.cert b{display:block;font-size:.98rem}.cert span{color:var(--mute);font-size:.85rem}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,980px);width:100%}
+dialog::backdrop{background:rgba(8,18,22,.82)}
+dialog img{width:100%;max-height:86vh;object-fit:contain;border-radius:8px;background:#fff}
+dialog button{position:absolute;top:-6px;right:-6px;background:var(--amber);border:0;border-radius:99px;width:36px;height:36px;font-size:1.2rem;cursor:pointer}
+.dwrap{position:relative;padding:8px}
+/* research / contact */
+.paper{background:var(--night);color:#D5E4E6;border-radius:10px;padding:30px}
+.paper h3{font-size:1.4rem;color:#fff;margin-bottom:10px}.paper .chips li{background:transparent;border-color:#2C4852;color:#BFD3D6}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.contact a{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.contact a:hover{border-color:var(--teal)}.contact small{display:block;color:var(--mute)}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media(max-width:800px){.hero .grid,.cols,.proj{grid-template-columns:1fr}.proj{gap:8px}section{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feed li.new{animation:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#home">Rakshitha Reddy</a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#recognitions">Recognitions</a><a href="#research">Research</a><a href="#events">Events</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap grid">
+<div>
+<h1>Rakshitha Reddy</h1>
+<div class="role">B.Tech Computer Science &amp; Engineering student</div>
+<p class="intro">Final-year student building in cloud security, blockchain and multi-agent AI. Foundation in AWS, Python, SQL, Linux and networking. Completed PwC Launchpad (CEDA Track) and the McKinsey Forward Program 2026.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="resume.pdf" download>Download resume</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="social"><a href="https://github.com/494-rakshu" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rakshitha-reddy-a6b6412a4" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="feed" aria-label="Decorative security event feed inspired by the SentinelX project">
+<div class="bar"><span>sentinelx / event-stream</span><span id="clock">live</span></div>
+<ul id="feed"></ul>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<div class="cols">
+<div>
+<p>I am a Computer Science and Engineering student at CMR Technical Campus, Hyderabad, with a strong interest in cloud computing, AWS, cybersecurity, artificial intelligence and blockchain.</p>
+<p>I enjoy building practical solutions that combine intelligent systems, secure architectures and modern web technologies. My projects cover AI-powered security monitoring, secure cloud storage, blockchain-based information retrieval and multi-agent AI systems.</p>
+<p>The PwC Launchpad CEDA Track and the McKinsey Forward Program 2026 strengthened my technical understanding, problem-solving and professional skills.</p>
+</div>
+<ul class="about-int"><li>Cloud computing and AWS</li><li>Cybersecurity and cloud security</li><li>Artificial intelligence and machine learning</li><li>Blockchain technology</li><li>Secure information retrieval</li><li>Multi-agent AI systems</li></ul>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Technical skills</h2><div class="skills" id="skillgrid"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2><p class="sub">Four projects across cloud security, secure storage, blockchain and AI agents.</p>
+
+<article class="proj featured"><div class="when">July 2026 – September 2026</div><div>
+<h3>SentinelX – Cloud Security Monitoring &amp; Incident Response Platform</h3>
+<p>An AI-powered platform that ingests, normalizes and analyzes security events for threat detection. It adds authentication and anomaly detection to flag suspicious activity, with a React dashboard for monitoring.</p>
+<ul><li>Security event ingestion and normalization</li><li>Anomaly detection using Isolation Forest</li><li>JWT-based authentication and REST API integration</li><li>Interactive security monitoring dashboard</li></ul>
+<p class="stack">Python, FastAPI, React, PostgreSQL, AWS Cloud Security, Isolation Forest, JWT, REST APIs, Docker</p>
+<a href="https://github.com/494-rakshu/SentinelX" target="_blank" rel="noopener">View SentinelX repository</a></div></article>
+
+<article class="proj"><div class="when">June 2026 – July 2026</div><div>
+<h3>Secure Cloud Storage</h3>
+<p>A file storage application that protects user files with authentication, encryption and access control, plus an admin dashboard for managing users and storage.</p>
+<ul><li>OTP-based authentication and secure password hashing</li><li>File encryption</li><li>Role-Based Access Control (RBAC)</li><li>User and storage management</li></ul>
+<p class="stack">Python, Flask, SQLite, HTML5, CSS3, JavaScript, Git, GitHub, RBAC</p>
+<a href="https://github.com/494-rakshu/secure-cloud-storage" target="_blank" rel="noopener">View Secure Cloud Storage repository</a></div></article>
+
+<article class="proj"><div class="when">February 2026 – April 2026</div><div>
+<h3>Secure Logistics Retrieval – Blockchain &amp; Ant Colony Optimization (IOMP)</h3>
+<p>A blockchain-based framework for secure logistics information retrieval, using Ant Colony Optimization to make retrieval more efficient while keeping data secure and intact.</p>
+<ul><li>Blockchain-based information handling and hashing for integrity</li><li>Ant Colony Optimization for optimized file retrieval</li><li>Encryption and decryption mechanisms</li></ul>
+<p class="stack">Python, Blockchain, Ant Colony Optimization, Encryption, Git</p>
+<a href="https://github.com/494-rakshu/IOMP" target="_blank" rel="noopener">View IOMP repository</a></div></article>
+
+<article class="proj"><div class="when">December 2025</div><div>
+<h3>DataSense – Multi-Agent AI System for Blockchain Intelligence</h3>
+<p>A multi-agent AI system that automates cryptocurrency market research. Agents collect data in parallel, analyze trends and generate structured research reports.</p>
+<ul><li>Multi-agent architecture with parallel data collection</li><li>Market trend analysis and structured report generation</li><li>Deployed on Vercel</li></ul>
+<p class="stack">LLMs, Multi-Agent Systems, Prompt Engineering, CoinGecko API, Tavily API, Vercel</p>
+<a href="https://github.com/494-rakshu/Datasense" target="_blank" rel="noopener">View DataSense repository</a></div></article>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="tl">
+<article><h3>CMR Technical Campus</h3><div class="meta">September 2023 – Present · Hyderabad, Telangana</div><p>Bachelor of Technology (B.Tech), Computer Science &amp; Engineering</p></article>
+<article><h3>S.B.R Residential Pre-University College</h3><div class="meta">July 2020 – May 2022 · Kalaburagi</div><p>Intermediate, PCMB (Physics, Chemistry, Mathematics, Biology)</p></article>
+<article><h3>Gurukul Public School</h3><div class="meta">May 2019 – May 2020 · Kalaburagi</div><p>Matriculation (SSC)</p></article>
+</div></div></section>
+
+<section id="leadership"><div class="wrap">
+<h2>Leadership &amp; activities</h2>
+<div class="tl">
+<article><h3>Treasurer – Student Affairs Council (SAC), CMRTC</h3><div class="meta">August 2026 – Present · Hyderabad</div><ul><li>Managed club finances by collecting membership dues</li><li>Handled approved payments and kept accurate financial records</li><li>Helped with design and documentation, and supported student activities</li></ul></article>
+<article><h3>Technical Lead – IEEE Students</h3><div class="meta">January 2025 – Present · Hyderabad</div><ul><li>Led planning and execution of technical workshops</li><li>Coordinated hackathons and coding events</li><li>Worked with faculty and industry professionals</li></ul></article>
+<article><h3>Executive Member – Intel Club, CMRTC</h3><div class="meta">December 2023 – Present · Hyderabad</div><ul><li>Coordinated technical events and workshops</li><li>Helped organize coding competitions and innovation initiatives</li></ul></article>
+</div></div></section>
+
+<section id="recognitions"><div class="wrap">
+<h2>Recognitions &amp; certifications</h2><p class="sub">Select a certificate to view it full size.</p>
+<div class="certs" id="certgrid"></div>
+<h3 style="margin:40px 0 14px;font-size:1.3rem">Other certifications</h3>
+<div class="cards" id="othercerts"></div>
+</div></section>
+
+<section id="research"><div class="wrap">
+<h2>Research &amp; publication</h2>
+<div class="paper">
+<h3>Optimized Blockchain-Based Framework for Secure Logistics Information Retrieval Using Ant Colony Optimization</h3>
+<p>Published in the International Journal of Engineering Development and Research (IJEDR), April 2026. The paper looks at how blockchain can support data integrity and secure information management, while Ant Colony Optimization improves the efficiency of retrieval.</p>
+<ul class="chips"><li>Blockchain</li><li>Ant Colony Optimization</li><li>Secure information retrieval</li><li>Data integrity</li></ul>
+</div></div></section>
+
+<section id="events"><div class="wrap">
+<h2>Events &amp; workshops</h2><div class="cards" id="eventgrid"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2><p class="sub">Open to internships and entry-level roles in cloud and security.</p>
+<div class="contact">
+<a href="mailto:brakshitareddy1234@gmail.com"><small>Email</small>brakshitareddy1234@gmail.com</a>
+<a href="tel:+917386531711"><small>Phone</small>+91 7386531711</a>
+<a href="https://github.com/494-rakshu" target="_blank" rel="noopener"><small>GitHub</small>github.com/494-rakshu</a>
+<a href="https://linkedin.com/in/rakshitha-reddy-a6b6412a4" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/rakshitha-reddy-a6b6412a4</a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Rakshitha Reddy. Designed &amp; developed by Rakshitha Reddy.</span><span><a href="https://github.com/494-rakshu" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/rakshitha-reddy-a6b6412a4" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
+
+<dialog id="dlg" aria-label="Certificate preview"><div class="dwrap"><button id="x" aria-label="Close">×</button><img id="big" alt=""></div></dialog>
+
+<script>
+const $=id=>document.getElementById(id);
+const skills={"Programming & data":["Python","SQL","Data Structures & Algorithms"],
+"Cloud & security":["AWS","Cloud Computing","Cloud Security","Authentication","Authorization","Linux","Computer Networking"],
+"AI & machine learning":["Machine Learning","Isolation Forest","Large Language Models","Multi-Agent Systems","Prompt Engineering"],
+"Web & backend":["Flask","FastAPI","React","REST APIs","PostgreSQL","SQLite"],
+"Tools & platforms":["Git","GitHub","Docker","Vercel","Blockchain"],
+"Languages":["English","Kannada","Hindi","Telugu"]};
+$('skillgrid').innerHTML=Object.entries(skills).map(([k,v])=>`<div><h3>${k}</h3><ul class="chips">${v.map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('');
+
+const certs=[
+["ccna-1","CCNA: Introduction to Networks","Cisco Networking Academy · 25 Dec 2025"],
+["ccna-2","CCNA: Switching, Routing, and Wireless Essentials","Cisco Networking Academy · 02 Jan 2026"],
+["ccna-3","CCNA: Enterprise Networking, Security, and Automation","Cisco Networking Academy · 27 Dec 2025"],
+["pwc","PwC Advisory Launchpad Program","Certificate of Participation · PwC · 07 Aug 2026"],
+["mckinsey","McKinsey.org Forward","Completed 23 Jun 2026"],
+["agentathon","Agentathon 2025","Google Developer Groups Hyderabad · 20–21 Dec 2025"],
+["startupedia","Startupedia 2026","Institute of Public Enterprise · Feb 2026 · B-plan: Draft & Drape"],
+["smart-interviews","Smart Coder – Silver Certified","Smart Interviews · Global rank 9819 of 56591 · 2026"],
+["datathon","Karnataka State Police Datathon 2026","Certificate of Participation · 11 Dec 2026"]];
+$('certgrid').innerHTML=certs.map(c=>`<button class="cert" data-s="assets/certs/${c[0]}.jpg" data-a="${c[1]}"><div class="im"><img loading="lazy" src="assets/certs/${c[0]}.jpg" alt="Certificate: ${c[1]}"></div><div class="tx"><b>${c[1]}</b><span>${c[2]}</span></div></button>`).join('');
+const d=$('dlg');
+$('certgrid').addEventListener('click',e=>{const b=e.target.closest('.cert');if(!b)return;$('big').src=b.dataset.s;$('big').alt=b.dataset.a;d.showModal()});
+$('x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});
+
+const other=[["CCNA","Cisco Networking Academy"],["Security, Compliance & IAM","Microsoft Learn"],["Modern Database System","PwC Launchpad"],["Cloud Engineering","PwC Launchpad"],["GenAI Prompt Engineering","PwC Launchpad"],["Soft Skills Certification","PwC Launchpad"],["Python Programming","PwC Launchpad"],["Chronicle Security Operations Platform Fundamentals","Google"]];
+$('othercerts').innerHTML=other.map(o=>`<div class="card"><b>${o[0]}</b><span>${o[1]}</span></div>`).join('');
+const ev=["AWS Builder Center Workshop 2026","MFUGH Milestone 1.0","STARTUPEDIA 2026","Smart India Hackathon 2025","Agentathon 2025 (36 hours)","Smart India Hackathon 2024","HACK4SDG 2024"];
+$('eventgrid').innerHTML=ev.map(e=>`<div class="card"><b>${e}</b></div>`).join('');
+$('yr').textContent=new Date().getFullYear();
+
+// hero event feed (decorative, inspired by SentinelX)
+const msgs=[["ok","auth.login","user=admin  jwt=valid"],["ok","s3.read","bucket=reports  score=0.02"],["ok","api.get","/events  200  41ms"],["warn","anomaly","login burst  score=0.91  flagged"],["ok","iam.check","role=analyst  allowed"],["warn","anomaly","unusual region  score=0.87  flagged"],["ok","rbac.check","role=viewer  read-only"],["ok","ingest","normalized 128 events"]];
+const feed=$('feed');let i=0;
+function add(){const m=msgs[i++%msgs.length],n=new Date(),t=n.toTimeString().slice(0,8);
+const li=document.createElement('li');li.className='new';li.innerHTML=`<span class="t">${t}</span><span class="${m[0]}">${m[1]}</span><span>${m[2]}</span>`;
+feed.appendChild(li);while(feed.children.length>8)feed.removeChild(feed.firstChild)}
+for(let k=0;k<6;k++)add();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(add,1800);
+</script>
+</body>
+</html>
